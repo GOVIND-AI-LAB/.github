@@ -305,3 +305,20 @@ MCP main test workflow (blob 2562715c59e2e0ac0f5bb8152d491a45d2612b94) declares 
 ### Status and gates
 
 190 source repository inventory, 184 retrieved license files, six rights holds and 43 screened file versions carried forward. Connector installations and all three existing named automations rechecked. Three organization repos remain accessible (two private, one public). No source edits, repository backups, copies, transfers, deletions, new spending or automation edits. Five proposed teams remain a permission plan, not created teams. Organization avatar, settings and actual teams/destination creation still require a supported write interface. No pilot has comprehensive copy clearance. Continue with source-specific privacy and dependency review, malformed-input fix verification, workflow provenance and destination readiness rather than repeating completed tests.
+
+
+## GHO-C12 — fix branch runtime verification, 2026-12-13
+
+Inventory recheck: 190 unique source repository IDs. Prior 184 retrieved license files, six rights holds and 43 screened file versions carried forward, not re-audited. Both connector installations remain visible and the three named existing automations remain enabled. No organization browser tab returned.
+
+### MCP Schema Inspector PR #1
+
+Live PR API returned open, unmerged, mergeable=true; base 0b47ccde5e610a33a1a46c5ef4e598c0b8540eeb and fix head f76e7a6115d19848d8ff6fd4afee61976890c9e1. Main remains at the base commit. Two existing Actions runs at the exact fix SHA (48973300996 and 48973296931) returned completed/success. No remote rerun, merge or source edit.
+
+The exact three retrieved files were reconstructed locally and Git blob SHA-1 independently checked: app.py 185b2890ed888207ef7d9fc66cc9bd2061ed3c86, test_app.py 20d2922d55c2e760071611880045532e77e4ab43, example.json 39fdc047c75c348ad371212b73dc1229e3a21337. All three matched. Python 3.13.5, minimal environment: unittest discover ran four tests, all passed; default CLI returned a valid lookup with no errors, exit 0. Both previously failing null-entry/null-schema probes passed on the fix branch, including processing a subsequent valid tool. These are additional test executions on a new revision, not additional unique test cases across all pilots. Cumulative recorded executions from C10-C12: 24 passing original-suite test executions and five successful CLI executions.
+
+Remaining robustness probes: null top-level manifest raises TypeError, missing tools raises KeyError, null tools raises TypeError, empty object in place of tools list returns an empty result instead of rejecting malformed input. Four additional probes do not meet a strict graceful-validation expectation. These are review findings, not a new fix. Do not merge or modify the original repository under this preservation scope.
+
+### Copy readiness
+
+Existing CI success and limited heuristic secret screening do not establish production or copy clearance. Require strict manifest envelope validation and review of other pilot input bounds, dependency provenance, sensitive data and full workflow policies before considering a destination. The C10 team permission plan remains proposed. No avatar upload, real team creation, new destination, backup or repository copy was performed. No deletion, transfer, automation edit or new spending. Organization-level write interface remains unavailable.
