@@ -242,3 +242,42 @@ AutoGPT and Dify remain separately held for mixed or modified terms. Preserve up
 MCP Schema Inspector: recursive manifests retrieved for the five distinct additional branch/PR-tip commits 077dd1d4cb3588607fc9d794df7523100fcb0d97, d19e29f1641608d388716107ba44cac0aa245f4a, f76e7a6115d19848d8ff6fd4afee61976890c9e1, 97067859def341412743fcda66adc734d9f909bb and fccedeb12b50610d0872f53f531fd1e8cd0dcfe8. No manifest truncation or submodules reported. Relative to previously screened main, 12 distinct new/changed blobs were retrieved and screened using the same five credential patterns, with zero matches and zero LFS pointers. Identical blobs were not fetched again. Together with C07's 29 snapshot files, 41 file instances have undergone limited screening. Intermediate commit history, broad source/privacy review and runtime tests remain pending; no pilot has copy clearance. No source code was changed.
 
 Final inventory recheck returned 190 unique public personal repositories, two private organization demo repositories and one public organization profile repository. Both connector installations remained visible; three existing named automations remained enabled. No automation settings changed. No active organization tab was returned by the browser interface; avatar upload, profile settings and actual team creation remain unverified/unperformed. Proposed research team structure from C06 remains a proposal. No repository copy, backup, deletion or transfer performed.
+
+
+## GHO-C10 — pilot history screening and local runtime evidence, 2026-12-13
+
+### History extension
+
+For MCP Schema Inspector, the five additional distinct branch/PR tip commit listings reached a root and collectively returned 17 unique commits including main. The 11 previously unscreened intermediate commit trees were retrieved without reported truncation or submodules. Comparing blob IDs with C06/C09 evidence identified two additional historical versions:
+
+| Source path | Historical commit | Blob SHA | Five-pattern matches |
+| --- | --- | --- | ---: |
+| contract_diff.py | 450cf94ddb780042acc873ef5bd2dc3f3fbd2452 | b48c013a2a7b66a5c88a0a0c9b21991b2dcfd2c1 | 0 |
+| test_contract_diff.py | c16c94bc2d88070dd934987968edfd7f09e29a9c | 6393348c79b1c996dde6982b88c97aece3aeb9ce | 0 |
+
+Cumulative recorded screening count: 43 file instances across four pilots. This covers the enumerated commit-tree blobs at the checked refs for the limited five-pattern scan, not unreachable objects, later commits, complete privacy review, dependency risk, or all credential formats.
+
+### Local execution
+
+The original app.py, test_app.py and example.json for each of two pinned source commits were retrieved and reconstructed in isolated temporary working directories. All six reconstructed Git blob hashes matched the source hashes before execution. Python standard-library unittest discovery and the default CLI example were executed with a restricted environment. No network or external service was required by the reviewed code.
+
+| Pilot | Pinned commit | Unit tests | CLI |
+| --- | --- | --- | --- |
+| agent-approval-gate | 2ce5b652d41084612908ae012a02e136f729980b | 2/2 passed | Exit 0; allowed and approval_required states |
+| agent-secret-redactor | b1ebea0e1074f8b24546900bbdf944f253a416a4 | 2/2 passed | Exit 0; synthetic key redacted |
+
+These are narrow prototype tests, not independent production acceptance. Approval receipts must be authenticated by the host; the redactor is heuristic and cannot guarantee removal of every secret. No source modifications, remote CI reruns or destination repository copies performed.
+
+### Proposed team permission plan
+
+| Proposed GitHub team slug | Initial repository permission | Purpose |
+| --- | --- | --- |
+| agent-systems | Read, write only after maintainer approval | Agent workflows and interoperability |
+| intelligence-evaluation | Read, write only after maintainer approval | Retrieval and reasoning evaluation |
+| safety-governance | Read, triage where authorized | Security and governance review |
+| research-publications | Read; drafts reviewed before publishing | Research documentation and reproducibility |
+| open-source-engineering | Read, scoped write where approved | Engineering and community maintenance |
+
+Proposed only; no team has been created or assigned an owner. Do not broaden existing permissions or change organization-wide security policies without verifying account recovery and automation compatibility.
+
+Prior inventory: 190, 184 license files retrieved, six rights clarification holds. No new license grant or clearance. Connector installations and three existing automations rechecked active in C10. Avatar upload, organization settings, team creation and new repository creation remain unavailable through the current interface. No new spending, deletion, transfer, external repository duplication or automation edits.
