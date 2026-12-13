@@ -111,3 +111,48 @@ These are suggested working groups, not existing GitHub teams or staffed departm
 | Retrieval-Quality-Benchmark | 80e22ebc63bf9bdf2e43c9151d6af9efd8f62f7c | 8 | 0 |
 
 Five heuristic patterns: private key headers, GitHub classic tokens, fine-grained GitHub tokens, AWS access-key IDs and OpenAI-style keys. The 22 newly read files returned no matches and no LFS pointers. The three workflows had no explicit write-all setting or secrets expression; two use version tags and one uses commit-pinned actions. This is not an exhaustive secret, source, workflow, or history audit. No tests were executed in this review. No repositories copied or created, no source changes, no automation edits. Destination creation, organization settings, team creation and avatar upload are not supported by the current connector. No copy is cleared.
+
+## GHO-C08 — integration recheck and history inventory, 2026-12-13
+
+32 additional distinct source LICENSE files retrieved in full and identified as MIT, all reporting blob SHA `7b36ec40c9410382603c4db7e5de0d66b8aa9145`. Cumulative recorded count: 133 of 189 (131 MIT, 2 special-license reviews); 56 remaining. Earlier totals carried forward, not independently re-audited in this batch.
+
+| Public source | License |
+| --- | --- |
+| Audio-Silence-Interval-Summarizer | [MIT](https://github.com/Govind-Singh999/Audio-Silence-Interval-Summarizer/blob/main/LICENSE) |
+| Browser-Navigation-Origin-Policy-Checker | [MIT](https://github.com/Govind-Singh999/Browser-Navigation-Origin-Policy-Checker/blob/main/LICENSE) |
+| Dataset-Class-Imbalance-Reporter | [MIT](https://github.com/Govind-Singh999/Dataset-Class-Imbalance-Reporter/blob/main/LICENSE) |
+| LLM-Response-Consensus-Analyzer | [MIT](https://github.com/Govind-Singh999/LLM-Response-Consensus-Analyzer/blob/main/LICENSE) |
+| Document-Heading-Hierarchy-Linter | [MIT](https://github.com/Govind-Singh999/Document-Heading-Hierarchy-Linter/blob/main/LICENSE) |
+| Workflow-Event-Sequence-Gap-Detector | [MIT](https://github.com/Govind-Singh999/Workflow-Event-Sequence-Gap-Detector/blob/main/LICENSE) |
+| Tender-Eligibility-Rule-Linter | [MIT](https://github.com/Govind-Singh999/Tender-Eligibility-Rule-Linter/blob/main/LICENSE) |
+| Inverted-Index-Term-Statistics | [MIT](https://github.com/Govind-Singh999/Inverted-Index-Term-Statistics/blob/main/LICENSE) |
+| Audio-Clock-Drift-Estimator | [MIT](https://github.com/Govind-Singh999/Audio-Clock-Drift-Estimator/blob/main/LICENSE) |
+| CRM-Follow-Up-SLA-Tracker | [MIT](https://github.com/Govind-Singh999/CRM-Follow-Up-SLA-Tracker/blob/main/LICENSE) |
+| HTTP-Redirect-Chain-Auditor | [MIT](https://github.com/Govind-Singh999/HTTP-Redirect-Chain-Auditor/blob/main/LICENSE) |
+| Dataset-Label-Distribution-Drift-Monitor | [MIT](https://github.com/Govind-Singh999/Dataset-Label-Distribution-Drift-Monitor/blob/main/LICENSE) |
+| LLM-Streaming-Chunk-Assembler | [MIT](https://github.com/Govind-Singh999/LLM-Streaming-Chunk-Assembler/blob/main/LICENSE) |
+| Agent-Dependency-Version-Range-Checker | [MIT](https://github.com/Govind-Singh999/Agent-Dependency-Version-Range-Checker/blob/main/LICENSE) |
+| Document-Cross-Reference-Resolver | [MIT](https://github.com/Govind-Singh999/Document-Cross-Reference-Resolver/blob/main/LICENSE) |
+| Workflow-Circuit-Breaker-Simulator | [MIT](https://github.com/Govind-Singh999/Workflow-Circuit-Breaker-Simulator/blob/main/LICENSE) |
+| Procurement-Bid-Lot-Coverage-Analyzer | [MIT](https://github.com/Govind-Singh999/Procurement-Bid-Lot-Coverage-Analyzer/blob/main/LICENSE) |
+| Search-BM25-Scoring-Workbench | [MIT](https://github.com/Govind-Singh999/Search-BM25-Scoring-Workbench/blob/main/LICENSE) |
+| CRM-Account-Hierarchy-Validator | [MIT](https://github.com/Govind-Singh999/CRM-Account-Hierarchy-Validator/blob/main/LICENSE) |
+| Audio-PCM-Resampling-Workbench | [MIT](https://github.com/Govind-Singh999/Audio-PCM-Resampling-Workbench/blob/main/LICENSE) |
+| Dataset-Group-KFold-Planner | [MIT](https://github.com/Govind-Singh999/Dataset-Group-KFold-Planner/blob/main/LICENSE) |
+| HTTP-Media-Type-Negotiation-Workbench | [MIT](https://github.com/Govind-Singh999/HTTP-Media-Type-Negotiation-Workbench/blob/main/LICENSE) |
+| LLM-Stop-Sequence-Stream-Filter | [MIT](https://github.com/Govind-Singh999/LLM-Stop-Sequence-Stream-Filter/blob/main/LICENSE) |
+| Interview-Panel-Rotation-Planner | [MIT](https://github.com/Govind-Singh999/Interview-Panel-Rotation-Planner/blob/main/LICENSE) |
+| Document-UTF8-Offset-Mapper | [MIT](https://github.com/Govind-Singh999/Document-UTF8-Offset-Mapper/blob/main/LICENSE) |
+| Workflow-Quorum-Decision-Evaluator | [MIT](https://github.com/Govind-Singh999/Workflow-Quorum-Decision-Evaluator/blob/main/LICENSE) |
+| Procurement-Contract-Ceiling-Balance-Tracker | [MIT](https://github.com/Govind-Singh999/Procurement-Contract-Ceiling-Balance-Tracker/blob/main/LICENSE) |
+| Search-Positional-Phrase-Query-Engine | [MIT](https://github.com/Govind-Singh999/Search-Positional-Phrase-Query-Engine/blob/main/LICENSE) |
+| CRM-Customer-Cohort-Retention-Reporter | [MIT](https://github.com/Govind-Singh999/CRM-Customer-Cohort-Retention-Reporter/blob/main/LICENSE) |
+| Audio-PCM-Clipping-Analyzer | [MIT](https://github.com/Govind-Singh999/Audio-PCM-Clipping-Analyzer/blob/main/LICENSE) |
+| Dataset-Feature-Missingness-Profiler | [MIT](https://github.com/Govind-Singh999/Dataset-Feature-Missingness-Profiler/blob/main/LICENSE) |
+| HTTP-Entity-Tag-Comparison-Workbench | [MIT](https://github.com/Govind-Singh999/HTTP-Entity-Tag-Comparison-Workbench/blob/main/LICENSE) |
+
+### Integration and history inventory
+
+Organization connector installation 192482197 returned all-repository selection. Installation inventory returned three organization repositories, with admin and push permissions on all three; two remain private, and the organization profile repository is public. Existing automations were read-checked and not modified.
+
+For each of the four C07 pilot repositories, the main-branch commit listing returned one root commit matching the previously screened snapshot. The matching-refs endpoint returned only main for agent-approval-gate, agent-secret-redactor and Retrieval-Quality-Benchmark. For mcp-schema-inspector it returned four branch refs (including main) and four pull-request refs. The additional refs have not been content-screened. Main-only results and prior five-pattern screening do not establish comprehensive history, privacy or security clearance. Full source and workflow review remains required; no copy or destination creation performed. Organization avatar, settings and actual teams remain blocked by missing write interfaces. No source or automation changes, no new spending.
