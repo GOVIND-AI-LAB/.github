@@ -6,6 +6,8 @@ Independent AI research and open-source engineering initiative founded by [Govin
 
 Our goal is to explore reliable, accessible and responsible intelligent systems through practical engineering, reproducible experiments and transparent evaluation.
 
+[Research agenda](RESEARCH.md) · [Collaborate with us](COLLABORATION.md) · [Project website](https://govind-singh999.github.io/AgentForge-AI/)
+
 ## Research directions
 
 - Agentic AI, multi-agent workflows and human approval
