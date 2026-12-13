@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "checkpoint": "GHO-C14",
+  "review_date": "2026-12-13",
+  "source": {
+    "repository": "Govind-Singh999/Retrieval-Quality-Benchmark",
+    "commit": "80e22ebc63bf9bdf2e43c9151d6af9efd8f62f7c",
+    "branch": "main",
+    "fork": false,
+    "license": "MIT",
+    "copyright": "2026 Govind Singh Kushwah"
+  },
+  "manifest": [
+    {
+      "path": ".github/workflows/regression.yml",
+      "git_blob_sha1": "bd02de24ba2ab2536b97e756e4cad0a3cb449fff",
+      "bytes": 535,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha1": "7b36ec40c9410382603c4db7e5de0d66b8aa9145",
+      "bytes": 1077,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "a53caf61b0ee2a8c3f8cfcfcba6dd3aba8398dfe",
+      "bytes": 2333,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "TEST_REPORT.txt",
+      "git_blob_sha1": "449f4037a4b5b725dcccaa403d8a12e39a2a807a",
+      "bytes": 1185,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "examples/results.json",
+      "git_blob_sha1": "0bb93c4b647d2ef6a128707e2bacc9aee7ae05e8",
+      "bytes": 934,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "examples/synthetic.json",
+      "git_blob_sha1": "86cb87897fb7625d0ceb43433fa3cc00c6d7ce26",
+      "bytes": 232,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "retrieval_eval.py",
+      "git_blob_sha1": "472f8b5555b8c0243eecbcdde332e62541e8abbe",
+      "bytes": 3479,
+      "mode": "100644",
+      "recomputed_match": true
+    },
+    {
+      "path": "tests/test_retrieval_eval.py",
+      "git_blob_sha1": "6754b87edd619c7c3f15d85e91bad5e73e791719",
+      "bytes": 2525,
+      "mode": "100644",
+      "recomputed_match": true
+    }
+  ],
+  "verification": {
+    "git_blob_hash_algorithm": "SHA-1 of Git blob header and exact UTF-8 bytes",
+    "hash_implementation_known_vector_pass": true,
+    "files_matched": 8,
+    "files_total": 8,
+    "fixture_field_comparisons_passed": 26,
+    "fixture_field_comparisons_total": 26,
+    "ci_run_id": 48467645704,
+    "ci_conclusion": "success",
+    "ci_test_and_cli_steps": "success",
+    "ci_rerun_performed": false
+  },
+  "destination": {
+    "proposed_repository": "GOVIND-AI-LAB/Retrieval-Quality-Benchmark",
+    "visibility": "private initially, proposed only",
+    "created": false,
+    "copy_performed": false,
+    "workflow_enablement": "not authorized by this manifest"
+  },
+  "remaining_gates": [
+    "Confirm repository creation capability and destination access",
+    "Confirm source rights and privacy review for intended use; do not include private settings or credentials",
+    "Approve snapshot versus history scope explicitly; preserve attribution and license",
+    "Ensure copied workflow cannot run before destination review",
+    "Compare destination file paths, modes, byte lengths and blob IDs; document any intentional exclusions",
+    "Review intended exposure and independent acceptance before release"
+  ],
+  "status": "preflight evidence only; not authorization or comprehensive security clearance"
+}
