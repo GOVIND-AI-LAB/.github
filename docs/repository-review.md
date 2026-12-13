@@ -322,3 +322,37 @@ Remaining robustness probes: null top-level manifest raises TypeError, missing t
 ### Copy readiness
 
 Existing CI success and limited heuristic secret screening do not establish production or copy clearance. Require strict manifest envelope validation and review of other pilot input bounds, dependency provenance, sensitive data and full workflow policies before considering a destination. The C10 team permission plan remains proposed. No avatar upload, real team creation, new destination, backup or repository copy was performed. No deletion, transfer, automation edit or new spending. Organization-level write interface remains unavailable.
+
+## GHO-C13 — action provenance and pilot robustness checks, 2026-12-13
+
+### Workflow provenance
+
+Read-only GitHub commit API checks returned the following reference resolutions in the official action repositories:
+
+| Action repository | Reference queried | Resolved commit | GitHub verification |
+| --- | --- | --- | --- |
+| actions/checkout | 11d5960a326750d5838078e36cf38b85af677262 | 11d5960a326750d5838078e36cf38b85af677262 | verified / valid |
+| actions/setup-python | ece7cb06caefa5fff74198d8649806c4678c61a1 | ece7cb06caefa5fff74198d8649806c4678c61a1 | verified / valid |
+| actions/checkout | v4 | 11d5960a326750d5838078e36cf38b85af677262 | verified / valid |
+| actions/setup-python | v5 | a26af69be951a213d495a4c3e4e4022e16d87065 | verified / valid |
+
+These are four reference checks, not four distinct commits. Verification is the provider-reported commit signature status, not an independent audit of action implementation, transitive dependencies or runner behavior. Tag resolutions are point-in-time observations and are mutable. The two SHA pins in the retrieval workflow resolve in their named upstream repositories. No source workflow was edited or triggered.
+
+### Actual local robustness testing
+
+Retrieved app.py from Agent Approval Gate at 2ce5b652d41084612908ae012a02e136f729980b and Agent Secret Redactor at b1ebea0e1074f8b24546900bbdf944f253a416a4. Reconstructed source bytes matched the reported Git blob hashes 47f55a2b99e6bc69a4bc83ca5d9597a490405ee0 and e4abd09e980a70ed3dca938178520322940ce213, respectively. Executed the reviewed functions in a local Python process with synthetic inputs only, with no network or external service calls.
+
+| Pilot | New functional checks | Outcomes |
+| --- | --- | --- |
+| Agent Approval Gate | deny unlisted action; require receipt; reject duplicate ID | 3/3 passed |
+| Agent Secret Redactor | synthetic bearer redaction; synthetic password redaction; ordinary text preservation | 3/3 passed |
+
+Four malformed-input probes failed graceful validation: approval missing actions (KeyError), approval null action entry (TypeError), redactor missing text (KeyError), redactor null text (TypeError). Two additional design-limit probes confirmed a caller-supplied unauthenticated approval receipt is accepted, and a short synthetic password value is not redacted. These are limitations of the documented prototype scope; authenticate receipts externally and do not treat heuristic redaction as complete secret protection. No real credentials used or recorded.
+
+Cumulative prior checkpoint counts: 24 original-suite passing test executions, five CLI executions, two successful historical CI runs at the MCP fix SHA; not rerun in C13. New C13 checks: six passing functional checks, four failed graceful-validation probes, two confirmed design limitations, two source hash matches. Keep these categories separate.
+
+### Destination readiness and organization status
+
+All four pilot repositories were returned public, unarchived and with main as default branch. Proposed copy order, subject to all review gates: Retrieval Quality Benchmark first (bounded evaluator and commit-pinned workflow), then MCP Schema Inspector only after separately approved validation remediation; Agent Approval Gate and Agent Secret Redactor after explicit host/input validation requirements. This is prioritization, not copy approval. No destination repository created. Before copying require confirmed source/ref selection, rights and privacy review, workflow policy review, destination visibility and disabled automation verification, and manifest comparison. Preserve notices and never migrate secrets.
+
+Live inventory returned 190 distinct public personal repository IDs, 3 organization repositories (2 private and 1 public), both connector installations, and three named automations enabled. Profile README retrieved unchanged. Earlier license audit totals of 184 retrieved files, six rights holds and 43 screened file versions carried forward without duplicate re-audit. No new license grant. No organization browser tab or organization-level write interface available; original avatar upload, settings, actual teams and destination creation remain blocked. No source edits, deletion, transfer, copy, backup, automation changes or new spending.
