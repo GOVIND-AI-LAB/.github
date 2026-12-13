@@ -29,6 +29,15 @@ The original repositories remain under their existing maintainer account. These 
 
 [Explore the public project directory](https://github.com/Govind-Singh999/AgentForge-AI/blob/main/PORTFOLIO.md).
 
+## Safety, governance and evaluation tools
+
+| Project | Current scope |
+| --- | --- |
+| [AI Governance Lab](https://github.com/Govind-Singh999/AI-Governance-Lab) | Local evaluation of privacy signals, prompt-injection risk and release decisions |
+| [Enterprise RAG Engine](https://github.com/Govind-Singh999/Enterprise-RAG-Engine) | Inspectable retrieval and grounded extractive QA baseline |
+| [Agent Approval Gate](https://github.com/Govind-Singh999/agent-approval-gate) | Offline permission and approval-receipt policy evaluation; does not execute actions |
+| [Agent Secret Redactor](https://github.com/Govind-Singh999/agent-secret-redactor) | Heuristic credential-pattern redaction; not a comprehensive DLP system |
+
 ## Research and engineering principles
 
 - Document assumptions, limitations and evaluation methods.
