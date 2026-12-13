@@ -236,3 +236,9 @@ All returned blob SHA `7b36ec40c9410382603c4db7e5de0d66b8aa9145`.
 | Govind-Singh999 | Profile README only in root; standalone license not found; hold. |
 
 AutoGPT and Dify remain separately held for mixed or modified terms. Preserve upstream attribution and comply with all applicable license terms, including copyleft requirements where applicable. No blanket copy approval. No licenses added or changed on source repositories. No copies or transfers performed.
+
+### C09 pilot ref screening and final checks
+
+MCP Schema Inspector: recursive manifests retrieved for the five distinct additional branch/PR-tip commits 077dd1d4cb3588607fc9d794df7523100fcb0d97, d19e29f1641608d388716107ba44cac0aa245f4a, f76e7a6115d19848d8ff6fd4afee61976890c9e1, 97067859def341412743fcda66adc734d9f909bb and fccedeb12b50610d0872f53f531fd1e8cd0dcfe8. No manifest truncation or submodules reported. Relative to previously screened main, 12 distinct new/changed blobs were retrieved and screened using the same five credential patterns, with zero matches and zero LFS pointers. Identical blobs were not fetched again. Together with C07's 29 snapshot files, 41 file instances have undergone limited screening. Intermediate commit history, broad source/privacy review and runtime tests remain pending; no pilot has copy clearance. No source code was changed.
+
+Final inventory recheck returned 190 unique public personal repositories, two private organization demo repositories and one public organization profile repository. Both connector installations remained visible; three existing named automations remained enabled. No automation settings changed. No active organization tab was returned by the browser interface; avatar upload, profile settings and actual team creation remain unverified/unperformed. Proposed research team structure from C06 remains a proposal. No repository copy, backup, deletion or transfer performed.
