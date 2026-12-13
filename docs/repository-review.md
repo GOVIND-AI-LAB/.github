@@ -156,3 +156,83 @@ Five heuristic patterns: private key headers, GitHub classic tokens, fine-graine
 Organization connector installation 192482197 returned all-repository selection. Installation inventory returned three organization repositories, with admin and push permissions on all three; two remain private, and the organization profile repository is public. Existing automations were read-checked and not modified.
 
 For each of the four C07 pilot repositories, the main-branch commit listing returned one root commit matching the previously screened snapshot. The matching-refs endpoint returned only main for agent-approval-gate, agent-secret-redactor and Retrieval-Quality-Benchmark. For mcp-schema-inspector it returned four branch refs (including main) and four pull-request refs. The additional refs have not been content-screened. Main-only results and prior five-pattern screening do not establish comprehensive history, privacy or security clearance. Full source and workflow review remains required; no copy or destination creation performed. Organization avatar, settings and actual teams remain blocked by missing write interfaces. No source or automation changes, no new spending.
+
+## GHO-C09 — initial license inventory closure, 2026-12-13
+
+The installation inventory returned 190 entries across two pages, one more than the prior 189 (the additional profile repository is Govind-Singh999). The prior 133 retrieved license-file count is carried forward; this batch adds 51 distinct retrieved license files (46 MIT and five other license texts). Cumulative recorded count: 184 of 190 (177 MIT, seven other or special-license terms); six without retrieved standalone license files. All remaining candidates were checked for standard root license paths, and the six unresolved root directories and relevant README or rights notice were inspected. This is a preliminary repository-level classification, not comprehensive legal or security clearance.
+
+### 34 further MIT license files
+
+All returned blob SHA `7b36ec40c9410382603c4db7e5de0d66b8aa9145`.
+
+| Public source | License |
+| --- | --- |
+| LLM-Structured-JSON-Output-Checker | [MIT](https://github.com/Govind-Singh999/LLM-Structured-JSON-Output-Checker/blob/main/LICENSE) |
+| Interview-Question-Exposure-Balance-Reporter | [MIT](https://github.com/Govind-Singh999/Interview-Question-Exposure-Balance-Reporter/blob/main/LICENSE) |
+| Document-Line-Revision-Diff | [MIT](https://github.com/Govind-Singh999/Document-Line-Revision-Diff/blob/main/LICENSE) |
+| Workflow-Vector-Clock-Comparator | [MIT](https://github.com/Govind-Singh999/Workflow-Vector-Clock-Comparator/blob/main/LICENSE) |
+| Procurement-Bid-Security-Requirement-Checker | [MIT](https://github.com/Govind-Singh999/Procurement-Bid-Security-Requirement-Checker/blob/main/LICENSE) |
+| Search-Query-Expansion-Workbench | [MIT](https://github.com/Govind-Singh999/Search-Query-Expansion-Workbench/blob/main/LICENSE) |
+| CRM-Multi-Touch-Attribution-Allocator | [MIT](https://github.com/Govind-Singh999/CRM-Multi-Touch-Attribution-Allocator/blob/main/LICENSE) |
+| Audio-PCM-RMS-Level-Analyzer | [MIT](https://github.com/Govind-Singh999/Audio-PCM-RMS-Level-Analyzer/blob/main/LICENSE) |
+| Dataset-Train-Only-Standardization-Workbench | [MIT](https://github.com/Govind-Singh999/Dataset-Train-Only-Standardization-Workbench/blob/main/LICENSE) |
+| HTTP-Single-Byte-Range-Resolver | [MIT](https://github.com/Govind-Singh999/HTTP-Single-Byte-Range-Resolver/blob/main/LICENSE) |
+| LLM-Conversation-Tool-Result-Order-Linter | [MIT](https://github.com/Govind-Singh999/LLM-Conversation-Tool-Result-Order-Linter/blob/main/LICENSE) |
+| Interview-Question-Branch-Path-Auditor | [MIT](https://github.com/Govind-Singh999/Interview-Question-Branch-Path-Auditor/blob/main/LICENSE) |
+| Document-Page-Rotation-Mapper | [MIT](https://github.com/Govind-Singh999/Document-Page-Rotation-Mapper/blob/main/LICENSE) |
+| Workflow-Lease-Fencing-Auditor | [MIT](https://github.com/Govind-Singh999/Workflow-Lease-Fencing-Auditor/blob/main/LICENSE) |
+| Procurement-Delivery-Acceptance-Reconciler | [MIT](https://github.com/Govind-Singh999/Procurement-Delivery-Acceptance-Reconciler/blob/main/LICENSE) |
+| Search-Prefix-Autocomplete-Index | [MIT](https://github.com/Govind-Singh999/Search-Prefix-Autocomplete-Index/blob/main/LICENSE) |
+| CRM-Quote-Discount-Approval-Audit | [MIT](https://github.com/Govind-Singh999/CRM-Quote-Discount-Approval-Audit/blob/main/LICENSE) |
+| Audio-WAV-Header-Integrity-Auditor | [MIT](https://github.com/Govind-Singh999/Audio-WAV-Header-Integrity-Auditor/blob/main/LICENSE) |
+| Dataset-Train-Only-Categorical-Encoder | [MIT](https://github.com/Govind-Singh999/Dataset-Train-Only-Categorical-Encoder/blob/main/LICENSE) |
+| HTTP-Cache-Vary-Key-Builder | [MIT](https://github.com/Govind-Singh999/HTTP-Cache-Vary-Key-Builder/blob/main/LICENSE) |
+| LLM-JSON-Pointer-Extraction-Workbench | [MIT](https://github.com/Govind-Singh999/LLM-JSON-Pointer-Extraction-Workbench/blob/main/LICENSE) |
+| Interview-Timebox-Agenda-Planner | [MIT](https://github.com/Govind-Singh999/Interview-Timebox-Agenda-Planner/blob/main/LICENSE) |
+| Document-Paragraph-Span-Segmenter | [MIT](https://github.com/Govind-Singh999/Document-Paragraph-Span-Segmenter/blob/main/LICENSE) |
+| Workflow-Weighted-Fair-Queue-Planner | [MIT](https://github.com/Govind-Singh999/Workflow-Weighted-Fair-Queue-Planner/blob/main/LICENSE) |
+| Procurement-Invoice-Line-Tax-Reconciler | [MIT](https://github.com/Govind-Singh999/Procurement-Invoice-Line-Tax-Reconciler/blob/main/LICENSE) |
+| Search-Character-Trigram-Candidate-Index | [MIT](https://github.com/Govind-Singh999/Search-Character-Trigram-Candidate-Index/blob/main/LICENSE) |
+| CRM-Currency-Ledger-Rollup | [MIT](https://github.com/Govind-Singh999/CRM-Currency-Ledger-Rollup/blob/main/LICENSE) |
+| Audio-PCM-Peak-Normalization-Workbench | [MIT](https://github.com/Govind-Singh999/Audio-PCM-Peak-Normalization-Workbench/blob/main/LICENSE) |
+| Dataset-Train-Quantile-Binner | [MIT](https://github.com/Govind-Singh999/Dataset-Train-Quantile-Binner/blob/main/LICENSE) |
+| HTTP-Header-Field-Duplication-Auditor | [MIT](https://github.com/Govind-Singh999/HTTP-Header-Field-Duplication-Auditor/blob/main/LICENSE) |
+| LLM-Token-Logprob-Perplexity-Calculator | [MIT](https://github.com/Govind-Singh999/LLM-Token-Logprob-Perplexity-Calculator/blob/main/LICENSE) |
+| Interview-Feedback-Completeness-Matrix | [MIT](https://github.com/Govind-Singh999/Interview-Feedback-Completeness-Matrix/blob/main/LICENSE) |
+| Staffing-Requisition-Capacity-Planner | [MIT](https://github.com/Govind-Singh999/Staffing-Requisition-Capacity-Planner/blob/main/LICENSE) |
+| Synthetic-Data-Field-Policy-Audit | [MIT](https://github.com/Govind-Singh999/Synthetic-Data-Field-Policy-Audit/blob/main/LICENSE) |
+
+### Other reviewed source licenses
+
+| Source | Retrieved license | Blob SHA |
+| --- | --- | --- |
+| paperclip | [MIT](https://github.com/Govind-Singh999/paperclip/blob/master/LICENSE) | `a63594a5150d0ae00c3ddc36b61fa8f708c3ca8c` |
+| agency-agent | [MIT](https://github.com/Govind-Singh999/agency-agent/blob/main/LICENSE) | `523078c01624b9b1b1c551e75054b9d3a9f953ab` |
+| openclaw | [MIT](https://github.com/Govind-Singh999/openclaw/blob/main/LICENSE) | `ed064819ab537575d0cad902f7e5af4a3488b1d0` |
+| Superpowers | [MIT](https://github.com/Govind-Singh999/Superpowers/blob/main/LICENSE) | `abf0390320aa14406af7a520b9b0739fdda9bf08` |
+| deepseek-harness | [MIT](https://github.com/Govind-Singh999/deepseek-harness/blob/master/LICENSE) | `c1f7a78e89e4e4dc7b86664c3b3c76eb5eee1785` |
+| opencode | [MIT](https://github.com/Govind-Singh999/opencode/blob/dev/LICENSE) | `6439474beed8e0271df9862eff97ffd70ec2464c` |
+| gstack | [MIT](https://github.com/Govind-Singh999/gstack/blob/main/LICENSE) | `35029511144443297cad2d26e4bac17d0e352f93` |
+| ECC | [MIT](https://github.com/Govind-Singh999/ECC/blob/main/LICENSE) | `b832b6f642312312367c07688dc7426db40a82ed` |
+| SmartTubeLegacy | [MPL-2.0](https://github.com/Govind-Singh999/SmartTubeLegacy/blob/main-branch/LICENSE) | `a612ad9813b006ce81d1ee438dd784da99a54007` |
+| Reverse-Engineer-Anything | [MIT](https://github.com/Govind-Singh999/Reverse-Engineer-Anything/blob/main/LICENSE) | `2d476d24fa5a9ae2ab35e5fd121494049eb2ee5d` |
+| ponytail | [MIT](https://github.com/Govind-Singh999/ponytail/blob/main/LICENSE) | `715d483338cea4365f0d91a27799cf61226d6bcf` |
+| Hallmark | [MIT](https://github.com/Govind-Singh999/Hallmark/blob/main/LICENSE) | `f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa` |
+| ui-ux-pro-max-skill | [MIT](https://github.com/Govind-Singh999/ui-ux-pro-max-skill/blob/main/LICENSE) | `1e71cbf26660f31903807d099fe902c098fc7e4c` |
+| Scrapling | [BSD-3-Clause](https://github.com/Govind-Singh999/Scrapling/blob/main/LICENSE) | `41615aad07eb42df7f09997f207950098e853a68` |
+| Mobile-Security-Framework-MobSF | [GPL-3.0 text](https://github.com/Govind-Singh999/Mobile-Security-Framework-MobSF/blob/master/LICENSE) | `1be7f4f0f117ca01b6a146ce54b903b43981ec47` |
+| zaproxy | [Apache-2.0](https://github.com/Govind-Singh999/zaproxy/blob/main/LICENSE) | `8dada3edaf50dbc082c9a125058f25def75e625a` |
+| SafeLine | [GPL-3.0 text](https://github.com/Govind-Singh999/SafeLine/blob/main/LICENSE.md) | `f288702d2fa16d3cdf0035b15a9fcbc552cd88e7` |
+
+### Rights clarification holds
+
+| Source | Evidence / disposition |
+| --- | --- |
+| E-mail-Verifier | Root listing and README inspected; standalone license not found; hold. |
+| Resume-Parser-with-GUI-and-CSV-Export | Root listing and README inspected; standalone license not found; hold. |
+| AI-Energy-Intelligence | Root listing and README inspected; standalone license not found; hold. |
+| GIF-10-AI-Governance-Framework | [RIGHTS.md](https://github.com/Govind-Singh999/GIF-10-AI-Governance-Framework/blob/main/RIGHTS.md) proposes CC BY 4.0 subject to author confirmation and expressly does not grant it; hold. |
+| Govind---Companies | [README](https://github.com/Govind-Singh999/Govind---Companies/blob/main/README.md) declares MIT for original content and separate upstream licenses for third-party packages; no standalone root license retrieved; hold for component review. |
+| Govind-Singh999 | Profile README only in root; standalone license not found; hold. |
+
+AutoGPT and Dify remain separately held for mixed or modified terms. Preserve upstream attribution and comply with all applicable license terms, including copyleft requirements where applicable. No blanket copy approval. No licenses added or changed on source repositories. No copies or transfers performed.
