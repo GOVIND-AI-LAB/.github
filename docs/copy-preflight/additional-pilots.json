@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "checkpoint": "GHO-C15",
+  "date": "2026-12-13",
+  "verification": {
+    "algorithm": "Git blob SHA-1 over header and exact UTF-8 content bytes",
+    "known_vector_pass": true,
+    "distinct_hashes_recomputed": 15,
+    "manifest_entries_matched": 21,
+    "identical_blobs_deduplicated": true
+  },
+  "pilots": [
+    {
+      "repository": "Govind-Singh999/agent-approval-gate",
+      "commit": "2ce5b652d41084612908ae012a02e136f729980b",
+      "branch": "main",
+      "tree_truncated": false,
+      "submodules_reported": 0,
+      "files": [
+        {
+          "path": ".github/workflows/test.yml",
+          "git_blob_sha1": "2562715c59e2e0ac0f5bb8152d491a45d2612b94",
+          "bytes": 310,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": ".gitignore",
+          "git_blob_sha1": "b65f030381256e700517f9501ef08dbddca21cc8",
+          "bytes": 42,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "bf64da9aef3546381e84e5b6d9006a340b407d76",
+          "bytes": 1096,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "6bed84fee038b59c2854ec10c5a4e2077991f877",
+          "bytes": 882,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "app.py",
+          "git_blob_sha1": "47f55a2b99e6bc69a4bc83ca5d9597a490405ee0",
+          "bytes": 1058,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "example.json",
+          "git_blob_sha1": "f6bed6439fedd49598da65518901b44ed6973e5d",
+          "bytes": 211,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "test_app.py",
+          "git_blob_sha1": "d87227f3d1b19645808c4b96d0452c3a9017b6e6",
+          "bytes": 375,
+          "mode": "100644",
+          "recomputed_match": true
+        }
+      ],
+      "holds": [
+        "Authenticate approval receipts externally",
+        "Validate malformed action inputs",
+        "Mutable action tags and destination workflow policy require review"
+      ],
+      "copy_clearance": false,
+      "destination_created": false
+    },
+    {
+      "repository": "Govind-Singh999/agent-secret-redactor",
+      "commit": "b1ebea0e1074f8b24546900bbdf944f253a416a4",
+      "branch": "main",
+      "tree_truncated": false,
+      "submodules_reported": 0,
+      "files": [
+        {
+          "path": ".github/workflows/test.yml",
+          "git_blob_sha1": "2562715c59e2e0ac0f5bb8152d491a45d2612b94",
+          "bytes": 310,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": ".gitignore",
+          "git_blob_sha1": "b65f030381256e700517f9501ef08dbddca21cc8",
+          "bytes": 42,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "bf64da9aef3546381e84e5b6d9006a340b407d76",
+          "bytes": 1096,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "662ad0703f0adbc8958fb925ee190038e408889b",
+          "bytes": 691,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "app.py",
+          "git_blob_sha1": "e4abd09e980a70ed3dca938178520322940ce213",
+          "bytes": 906,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "example.json",
+          "git_blob_sha1": "2d45333e18d7e03eeafae6e471ae20413a5e5d80",
+          "bytes": 58,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "test_app.py",
+          "git_blob_sha1": "18420301118a5aadf44299a247001b4efa0a458e",
+          "bytes": 308,
+          "mode": "100644",
+          "recomputed_match": true
+        }
+      ],
+      "holds": [
+        "Validate text inputs",
+        "Heuristic redaction is not comprehensive",
+        "Mutable action tags and destination workflow policy require review"
+      ],
+      "copy_clearance": false,
+      "destination_created": false
+    },
+    {
+      "repository": "Govind-Singh999/mcp-schema-inspector",
+      "commit": "f76e7a6115d19848d8ff6fd4afee61976890c9e1",
+      "branch": "fix/malformed-manifest-entry-validation",
+      "tree_truncated": false,
+      "submodules_reported": 0,
+      "files": [
+        {
+          "path": ".github/workflows/test.yml",
+          "git_blob_sha1": "2562715c59e2e0ac0f5bb8152d491a45d2612b94",
+          "bytes": 310,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": ".gitignore",
+          "git_blob_sha1": "b65f030381256e700517f9501ef08dbddca21cc8",
+          "bytes": 42,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "bf64da9aef3546381e84e5b6d9006a340b407d76",
+          "bytes": 1096,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "d21d0d26c515bb7c3b90c3813b722def3ef63c73",
+          "bytes": 959,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "app.py",
+          "git_blob_sha1": "185b2890ed888207ef7d9fc66cc9bd2061ed3c86",
+          "bytes": 1558,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "example.json",
+          "git_blob_sha1": "39fdc047c75c348ad371212b73dc1229e3a21337",
+          "bytes": 260,
+          "mode": "100644",
+          "recomputed_match": true
+        },
+        {
+          "path": "test_app.py",
+          "git_blob_sha1": "20d2922d55c2e760071611880045532e77e4ab43",
+          "bytes": 1099,
+          "mode": "100644",
+          "recomputed_match": true
+        }
+      ],
+      "holds": [
+        "Fix branch is not canonical main; verify PR and approval before selecting",
+        "Strict manifest-envelope validation remains unresolved",
+        "Mutable action tags and destination workflow policy require review"
+      ],
+      "copy_clearance": false,
+      "destination_created": false
+    }
+  ],
+  "global_gates": [
+    "Preserve original source and copyright",
+    "Verify selected immutable revision and approved snapshot/history scope",
+    "Review data rights and privacy",
+    "Verify new private destination access and disabled workflows before copying",
+    "Compare destination manifest against approved source with documented exclusions"
+  ],
+  "copy_performed": false
+}
