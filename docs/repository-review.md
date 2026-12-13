@@ -281,3 +281,27 @@ These are narrow prototype tests, not independent production acceptance. Approva
 Proposed only; no team has been created or assigned an owner. Do not broaden existing permissions or change organization-wide security policies without verifying account recovery and automation compatibility.
 
 Prior inventory: 190, 184 license files retrieved, six rights clarification holds. No new license grant or clearance. Connector installations and three existing automations rechecked active in C10. Avatar upload, organization settings, team creation and new repository creation remain unavailable through the current interface. No new spending, deletion, transfer, external repository duplication or automation edits.
+
+
+## GHO-C11 — remaining pilot runtime tests and workflow review, 2026-12-13
+
+Original source, test and example files for MCP Schema Inspector main commit 0b47ccde5e610a33a1a46c5ef4e598c0b8540eeb and Retrieval Quality Benchmark main commit 80e22ebc63bf9bdf2e43c9151d6af9efd8f62f7c were retrieved via the connector. All six reconstructed local Git blob hashes matched the retrieved hashes. Python 3.13.5 ran the standard-library test suites and CLI examples in temporary directories with a minimal environment.
+
+| Pilot | Tests | CLI |
+| --- | --- | --- |
+| MCP Schema Inspector | 2/2 passed | Valid lookup manifest, zero reported errors |
+| Retrieval Quality Benchmark | 14/14 passed | Three synthetic cases, k=2 |
+
+Retrieval fixture macro metrics: precision 0.75, recall 0.75, reciprocal rank 0.75, nDCG 0.6934264036172708; abstention 1.0 on one unanswerable case. These are fixture results, not a general model benchmark. Cumulative recorded original tests: 20/20 passed and four CLI examples passed, including C10.
+
+### Additional negative checks
+
+MCP main baseline returns a duplicate-name finding for duplicate tool names, but raises AttributeError for a null tool entry or null inputSchema. Two additional malformed-input robustness probes therefore failed graceful handling. Existing branches include a malformed-entry fix; do not assume it is merged. Original repositories and PRs were not changed. The baseline is not copy-cleared.
+
+### Workflow review
+
+MCP main test workflow (blob 2562715c59e2e0ac0f5bb8152d491a45d2612b94) declares contents: read, runs Python tests and CLI, and uses checkout@v4/setup-python@v5 tags. C07 recorded the same workflow blob for Agent Approval Gate and Agent Secret Redactor. Tag-based action references are not immutable pins. Retrieval benchmark regression workflow (blob bd02de24ba2ab2536b97e756e4cad0a3cb449fff) uses contents: read, a five-minute timeout, checkout with persist-credentials false, pinned action commit SHAs and unittest/CLI commands. No remote workflow was run or modified; pinned action provenance and hosted runner behavior were not independently verified.
+
+### Status and gates
+
+190 source repository inventory, 184 retrieved license files, six rights holds and 43 screened file versions carried forward. Connector installations and all three existing named automations rechecked. Three organization repos remain accessible (two private, one public). No source edits, repository backups, copies, transfers, deletions, new spending or automation edits. Five proposed teams remain a permission plan, not created teams. Organization avatar, settings and actual teams/destination creation still require a supported write interface. No pilot has comprehensive copy clearance. Continue with source-specific privacy and dependency review, malformed-input fix verification, workflow provenance and destination readiness rather than repeating completed tests.
